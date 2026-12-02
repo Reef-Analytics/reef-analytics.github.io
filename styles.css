@@ -1,12 +1,13 @@
 /* ===== Variables ===== */
 :root {
-    --bg: #F0EEEB;
-    --card-bg: #FFFFFF;
-    --text: #2B2B2B;
-    --text-muted: #6B6B6B;
-    --border: #E5DFD3;
-    --border-hover: #C9BFAE;
-    --accent: #8B5E3C;
+    --bg: #1F2226;          /* charcoal */
+    --card-bg: #2A2E33;
+    --text: #ECEAE6;
+    --text-muted: #A3A8AE;
+    --border: #363B41;
+    --border-hover: #4D545B;
+    --accent: #4FC1B6;      /* reef teal */
+    --accent-text: #12181A; /* text on teal buttons */
 }
 
 html {
@@ -97,8 +98,10 @@ button:focus-visible {
 .button {
     display: inline-block;
     background-color: var(--accent);
-    color: #FFFFFF;
-    padding: 10px 20px;
+    color: var(--accent-text);
+    font-weight: 600;
+    padding: 12px 22px;
+    border: 1px solid var(--accent);
     border-radius: 6px;
     text-decoration: none;
     margin-top: 8px;
@@ -106,7 +109,19 @@ button:focus-visible {
 
 .button:hover {
     opacity: 0.85;
-    color: #FFFFFF;
+    color: var(--accent-text);
+}
+
+.button-secondary {
+    background-color: transparent;
+    color: var(--text);
+    border-color: var(--border-hover);
+}
+
+.button-secondary:hover {
+    color: var(--text);
+    border-color: var(--accent);
+    opacity: 1;
 }
 
 /* ===== Sections ===== */
@@ -188,7 +203,7 @@ section {
     color: var(--text);
     border-color: var(--border-hover);
     transform: scale(1.03);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
 }
 
 .project h3 {
@@ -244,7 +259,7 @@ section {
 .tab-button.active {
     background-color: var(--accent);
     border-color: var(--accent);
-    color: #FFFFFF;
+    color: var(--accent-text);
 }
 
 .tab-panel {
@@ -330,6 +345,216 @@ section {
     margin: 4px 0 8px;
 }
 
+/* ===== Top bar ===== */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.topbar nav ul {
+    margin: 0;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text);
+    font-weight: 700;
+    font-size: 1.15rem;
+    text-decoration: none;
+}
+
+.brand:hover {
+    color: var(--text);
+}
+
+.brand-mark {
+    display: inline-grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background-color: var(--accent);
+    color: var(--accent-text);
+    font-size: 0.9rem;
+}
+
+/* ===== Hero ===== */
+.hero {
+    padding: 72px 0 56px;
+    margin-bottom: 0;
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 0.85rem;
+    margin: 0 0 8px;
+}
+
+.hero h1 {
+    font-size: 3.4rem;
+    line-height: 1.1;
+    margin: 0 0 16px;
+}
+
+.hero .hero-text {
+    max-width: 640px;
+    font-size: 1.2rem;
+    color: var(--text-muted);
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+/* ===== Service cards ===== */
+.section-intro {
+    color: var(--text-muted);
+    max-width: 640px;
+    margin-top: -4px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--accent);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.card h3 {
+    margin: 0 0 8px;
+    font-size: 1.05rem;
+}
+
+.card p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* ===== Tags ===== */
+.tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 20px;
+    padding: 2px 10px;
+    margin-bottom: 10px;
+}
+
+/* ===== Approach steps ===== */
+.steps {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.steps li {
+    border-left: 2px solid var(--border-hover);
+    padding-left: 16px;
+}
+
+.step-number {
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.steps h3 {
+    margin: 4px 0 6px;
+    font-size: 1.05rem;
+}
+
+.steps p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* ===== Credentials ===== */
+.cert {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+    max-width: 560px;
+}
+
+.cert-icon {
+    width: 40px;
+    height: 40px;
+}
+
+.cert h3 {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.cert p {
+    margin: 2px 0 0;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* ===== Contact call to action ===== */
+.cta {
+    text-align: center;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 48px 24px;
+    margin-bottom: 40px;
+}
+
+.cta p {
+    color: var(--text-muted);
+    max-width: 520px;
+    margin: 0 auto 16px;
+}
+
+.cta .note {
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+
+/* ===== Demo note (project page) ===== */
+.demo-note {
+    background-color: var(--card-bg);
+    border-left: 3px solid var(--accent);
+    border-radius: 4px;
+    padding: 10px 16px;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
 /* ===== Footer ===== */
 footer {
     border-top: 1px solid var(--border);
@@ -344,8 +569,13 @@ footer {
         padding: 24px 20px;
     }
 
-    h1 {
+    h1,
+    .hero h1 {
         font-size: 2.2rem;
+    }
+
+    .hero {
+        padding: 48px 0 36px;
     }
 
     header p {
