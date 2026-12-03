@@ -1,9 +1,10 @@
 /* Hallmark · shape: Workbench (kept order) · genre: modern-minimal · theme: brand · redesign: full
- * paper: oklch(20.5% 0.009 230) · accent: oklch(74.5% 0.11 184) · display: Geist 600 · body: Geist 400 · hero: Stage (/), Banner (/projects/mine-operations) · nav: edge-aligned sticky · footer: mast · signature: the real production dashboard, framed large on the first screen
- * axes: dark/grotesk-sans/chromatic-teal · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+ * paper: oklch(19% 0.012 45) · accent: oklch(68% 0.15 40) · display: Geist 600 · body: Geist 400 · hero: Stage (/), Banner (/projects/mine-operations) · nav: edge-aligned sticky · footer: mast · signature: the real production dashboard, framed large on the first screen
+ * axes: dark/grotesk-sans/chromatic-rust · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · sweep: Floor 0 open (76 is the sandbox blocking api.iconify.design, live site unaffected) · Reflex 0 open, 3 waived (44c, 77, 79) · finish-review: in-thread · 3 findings (hero head stub, hero gap, tab primary clash) · 3 resolved */
 /* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: P, a services page argues by showing; led with the pipeline itself (raw, clean, marts, dashboard) instead of feature cards */
 /* Hallmark · waive 44c · /projects/mine-operations is a Banner: the overview starts above the fold · a case study page leads with its title, the pipeline below is the content */
+/* Hallmark · palette: iron ore (warm dark, rust signal) by request, replacing the reef teal and charcoal · the RA mark and favicon follow the accent */
 /* Hallmark · waive 79 · the hero's text ends level with the dashboard and the next section's head already shows above the 900px fold · a taller visual would push the plan below it */
 /* Hallmark · waive 77 · Overview and What we’d add next are the owner's short case study copy · nothing to show there yet, padded sections would be worse */
 /* Hallmark · reworded hero line "Your site's data team, on a monthly plan. We build and look after your production, maintenance and safety reporting in Power BI, so you get the reports you need without hiring a data team." to "Your site’s data team on a monthly plan: Power BI reporting for production, maintenance and safety." · 58 names the hero paragraph */
