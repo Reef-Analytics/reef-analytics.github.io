@@ -11,167 +11,226 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.reefanalytics.com.au/">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%234FC1B6'/%3E%3Ctext x='32' y='42' font-family='system-ui,sans-serif' font-size='28' font-weight='700' fill='%231F2226' text-anchor='middle'%3ERA%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&family=Geist+Mono:wght@400&display=swap">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-    <link rel="stylesheet" href="styles.css?v=2">
+    <link rel="stylesheet" href="styles.css?v=3">
 </head>
 
 <body>
     <!-- ===== Top bar ===== -->
     <div class="topbar">
-        <a href="#" class="brand"><span class="brand-mark">RA</span> Reef Analytics</a>
-        <nav>
-            <ul>
-                <li><a href="#services">Monthly plan</a></li>
-                <li><a href="#case-studies">Case studies</a></li>
-                <li><a href="#approach">Approach</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+        <div class="container topbar-inner">
+            <a href="#" class="brand" aria-label="Reef Analytics, back to top"><span class="brand-mark">RA</span> Reef Analytics</a>
+            <nav aria-label="Main">
+                <ul>
+                    <li><a href="#services">Monthly plan</a></li>
+                    <li><a href="#case-studies">Case studies</a></li>
+                    <li><a href="#approach">Approach</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </div>
 
     <!-- ===== Hero ===== -->
     <header class="hero">
-        <p class="eyebrow">Mining data &amp; reporting</p>
-        <h1>Mine data you can trust.</h1>
-        <p class="hero-text">Your site's data team, on a monthly plan. We build and look after your production, maintenance and safety reporting in Power BI, so you get the reports you need without hiring a data team.</p>
-        <div class="hero-actions">
-            <a href="#contact" class="button">Book a free discovery call</a>
-            <a href="#case-studies" class="button button-secondary">See our work</a>
+        <div class="container hero-grid">
+            <div class="hero-copy">
+                <h1>Mine data you can trust.</h1>
+                <p class="lead">Your site’s data team on a monthly plan: Power BI reporting for production, maintenance and safety.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="button">Book a free discovery call</a>
+                    <a href="#case-studies" class="button button-secondary">See our work</a>
+                </div>
+            </div>
+            <figure class="hero-visual">
+                <div class="frame">
+                    <img src="images/dashboard_production.png" width="1800" height="1032" alt="Mine production dashboard showing total tonnes, load count, payload compliance, strip ratio and daily tonnes by shift">
+                </div>
+                <figcaption>Production report from our demo project, on synthetic site data</figcaption>
+            </figure>
         </div>
     </header>
 
     <main>
         <!-- ===== Monthly plan ===== -->
-        <section id="services">
-            <h2>One monthly plan. Everything included.</h2>
-            <p class="section-intro">One monthly fee per site. No hiring, no long project quotes, and no paying again every time you need a new report.</p>
+        <section id="services" class="section">
+            <div class="container">
+                <div class="head-split">
+                    <h2>One monthly plan. Everything included.</h2>
+                    <p class="lead">One monthly fee per site. No hiring, no long project quotes, and no paying again every time you need a new report.</p>
+                </div>
 
-            <div class="cards">
-                <div class="card">
-                    <h3>Unlimited dashboards &amp; reports</h3>
-                    <p>Ask for as many as you need, from daily production and payload compliance to maintenance availability and HSE leading indicators.</p>
-                </div>
-                <div class="card">
-                    <h3>We fix them when they break</h3>
-                    <p>A new fleet number, a changed export or a missing shift. When a report breaks, we find the cause and fix it.</p>
-                </div>
-                <div class="card">
-                    <h3>Ongoing maintenance</h3>
-                    <p>Your reports stay accurate and up to date as the site, the fleet and the plan change.</p>
-                </div>
-                <div class="card">
-                    <h3>Better data at the source</h3>
-                    <p>We help your site improve how it collects and stores data, so the numbers get more reliable month by month.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== Why us ===== -->
-        <section id="why">
-            <h2>Why Reef Analytics</h2>
-            <div class="cards">
-                <div class="card">
-                    <h3>We know mining</h3>
-                    <p>Founded by a mining engineer with open pit and underground experience. We speak your language: tonnes, strip ratio, availability, Take 5s.</p>
-                </div>
-                <div class="card">
-                    <h3>We work with imperfect data</h3>
-                    <p>Site data is never perfect. We start with what you already have and improve it over time.</p>
-                </div>
-                <div class="card">
-                    <h3>Cheaper than hiring</h3>
-                    <p>Get the output of an in-house data analyst for a fixed monthly fee, without recruitment, onboarding or leave cover.</p>
-                </div>
+                <dl class="rows">
+                    <div class="row">
+                        <dt>Unlimited dashboards &amp; reports</dt>
+                        <dd>Ask for as many as you need, from daily production and payload compliance to maintenance availability and HSE leading indicators.</dd>
+                    </div>
+                    <div class="row">
+                        <dt>We fix them when they break</dt>
+                        <dd>A new fleet number, a changed export or a missing shift. When a report breaks, we find the cause and fix it.</dd>
+                    </div>
+                    <div class="row">
+                        <dt>Ongoing maintenance</dt>
+                        <dd>Your reports stay accurate and up to date as the site, the fleet and the plan change.</dd>
+                    </div>
+                    <div class="row">
+                        <dt>Better data at the source</dt>
+                        <dd>We help your site improve how it collects and stores data, so the numbers get more reliable month by month.</dd>
+                    </div>
+                </dl>
             </div>
         </section>
 
         <!-- ===== Case studies ===== -->
-        <section id="case-studies">
-            <h2>Case studies</h2>
-
-            <a href="projects/mine-operations.html" class="project">
-                <img src="images/dashboard_production.png" alt="Preview of the mine production dashboard" class="project-thumb" loading="lazy">
-                <span class="tag">Demo project</span>
-                <h3>Mine Operations Data Pipeline</h3>
-                <p>Turning messy site spreadsheets into one production, maintenance and safety dashboard.</p>
-                <span class="project-link">View case study →</span>
-            </a>
-        </section>
-
-        <!-- ===== Approach ===== -->
-        <section id="approach">
-            <h2>How we work</h2>
-            <ol class="steps">
-                <li>
-                    <span class="step-number">01</span>
-                    <h3>Discovery call</h3>
-                    <p>A free 30-minute call to understand your site, your data and the reporting you need.</p>
-                </li>
-                <li>
-                    <span class="step-number">02</span>
-                    <h3>Setup</h3>
-                    <p>We connect, clean and model your existing data, then build your first core reports.</p>
-                </li>
-                <li>
-                    <span class="step-number">03</span>
-                    <h3>Ask for what you need</h3>
-                    <p>Send through new dashboard and report requests any time, and we build them.</p>
-                </li>
-                <li>
-                    <span class="step-number">04</span>
-                    <h3>We keep it running</h3>
-                    <p>We fix what breaks, keep reports current and help improve how your site captures data.</p>
-                </li>
-            </ol>
-        </section>
-
-        <!-- ===== Guarantee ===== -->
-        <section id="guarantee">
-            <h2>Our guarantee</h2>
-            <p class="section-intro">Unlike many analytics businesses, we want to be sure we're giving you real value before you keep paying us.</p>
-
-            <div class="cards">
-                <div class="card">
-                    <h3>First month refund</h3>
-                    <p>If the first month isn't what you expected, tell us before it ends and we'll refund it in full. No strings attached.</p>
+        <section id="case-studies" class="section section-l">
+            <div class="container">
+                <div class="head-split">
+                    <h2>Case studies</h2>
+                    <div class="case-intro">
+                        <h3>Mine Operations Data Pipeline</h3>
+                        <p>Turning messy site spreadsheets into one production, maintenance and safety dashboard.</p>
+                    </div>
                 </div>
-                <div class="card">
-                    <h3>Cancel any time</h3>
-                    <p>No lock-in contract and no cancellation fees. If the plan stops being useful, you can cancel whenever you like.</p>
+
+                <a href="projects/mine-operations.html" class="project">
+                    <ol class="pipeline">
+                        <li class="pipeline-step">
+                            <div class="frame"><img src="images/messy_data_sample.jpg" width="2453" height="910" alt="" loading="lazy"></div>
+                            <p><span class="file">01</span> Raw Excel exports</p>
+                        </li>
+                        <li class="pipeline-step">
+                            <div class="frame"><img src="images/clean_data_sample.jpg" width="2607" height="851" alt="" loading="lazy"></div>
+                            <p><span class="file">02</span> Cleaned in dbt</p>
+                        </li>
+                        <li class="pipeline-step">
+                            <div class="frame frame-light"><img src="images/data_marts.png" width="1080" height="888" alt="" loading="lazy"></div>
+                            <p><span class="file">03</span> Star schema marts</p>
+                        </li>
+                        <li class="pipeline-step pipeline-lead">
+                            <div class="frame"><img src="images/dashboard_maintenance.png" width="1800" height="1032" alt="" loading="lazy"></div>
+                            <p><span class="file">04</span> Dashboard: availability, MTBF, MTTR and a downtime Pareto</p>
+                        </li>
+                    </ol>
+                    <span class="project-foot">
+                        <span class="project-link">View the case study</span>
+                        <span class="project-note">Demo project, built on synthetic data</span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ===== Why us ===== -->
+        <section id="why" class="section">
+            <div class="container">
+                <h2>Why Reef Analytics</h2>
+                <div class="facts">
+                    <div class="fact">
+                        <h3>We know mining</h3>
+                        <p>Founded by a mining engineer with open pit and underground experience. We speak your language: tonnes, strip ratio, availability, Take 5s.</p>
+                    </div>
+                    <div class="fact">
+                        <h3>We work with imperfect data</h3>
+                        <p>Site data is never perfect. We start with what you already have and improve it over time.</p>
+                    </div>
+                    <div class="fact">
+                        <h3>Cheaper than hiring</h3>
+                        <p>Get the output of an in-house data analyst for a fixed monthly fee, without recruitment, onboarding or leave cover.</p>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- ===== Tools ===== -->
-        <section id="credentials">
-            <h2>Tools we use</h2>
-
-            <!-- Add your PL-300 certificate here once you've passed it -->
-
-            <ul class="skills">
-                <li><img src="https://api.iconify.design/logos/microsoft-power-bi.svg" alt=""> Power BI</li>
-                <li><i class="devicon-microsoftsqlserver-plain colored"></i> SQL</li>
-                <li><i class="devicon-python-plain colored"></i> Python</li>
-                <li><img src="https://api.iconify.design/logos/dbt-icon.svg" alt=""> dbt</li>
-                <li><img src="https://api.iconify.design/selfhst/microsoft-excel.svg" alt=""> Excel</li>
-                <li><i class="devicon-azure-plain colored"></i> Azure</li>
-                <li><img src="https://api.iconify.design/logos/databricks-icon.svg" alt=""> Databricks</li>
-            </ul>
+        <!-- ===== Approach ===== -->
+        <section id="approach" class="section band">
+            <div class="container">
+                <h2>How we work</h2>
+                <ol class="steps">
+                    <li>
+                        <h3>Discovery call</h3>
+                        <p>A free 30‑minute call to understand your site, your data and the reporting you need.</p>
+                    </li>
+                    <li>
+                        <h3>Setup</h3>
+                        <p>We connect, clean and model your existing data, then build your first core reports.</p>
+                    </li>
+                    <li>
+                        <h3>Ask for what you need</h3>
+                        <p>Send through new dashboard and report requests any time, and we build them.</p>
+                    </li>
+                    <li>
+                        <h3>We keep it running</h3>
+                        <p>We fix what breaks, keep reports current and help improve how your site captures data.</p>
+                    </li>
+                </ol>
+            </div>
         </section>
+
+        <div class="section">
+            <div class="container pair">
+                <!-- ===== Guarantee ===== -->
+                <section id="guarantee">
+                    <h2>Our guarantee</h2>
+                    <p class="lead">Unlike many analytics businesses, we want to be sure we’re giving you real value before you keep paying us.</p>
+                    <dl class="terms">
+                        <div>
+                            <dt>First month refund</dt>
+                            <dd>If the first month isn’t what you expected, tell us before it ends and we’ll refund it in full. No strings attached.</dd>
+                        </div>
+                        <div>
+                            <dt>Cancel any time</dt>
+                            <dd>No lock-in contract and no cancellation fees. If the plan stops being useful, you can cancel whenever you like.</dd>
+                        </div>
+                    </dl>
+                </section>
+
+                <!-- ===== Tools ===== -->
+                <section id="credentials">
+                    <h2>Tools we use</h2>
+
+                    <!-- Add your PL-300 certificate here once you've passed it -->
+
+                    <ul class="skills">
+                        <li><img src="https://api.iconify.design/logos/microsoft-power-bi.svg" alt="" width="20" height="20"> Power BI</li>
+                        <li><i class="devicon-microsoftsqlserver-plain colored"></i> SQL</li>
+                        <li><i class="devicon-python-plain colored"></i> Python</li>
+                        <li><img src="https://api.iconify.design/logos/dbt-icon.svg" alt="" width="20" height="20"> dbt</li>
+                        <li><img src="https://api.iconify.design/selfhst/microsoft-excel.svg" alt="" width="20" height="20"> Excel</li>
+                        <li><i class="devicon-azure-plain colored"></i> Azure</li>
+                        <li><img src="https://api.iconify.design/logos/databricks-icon.svg" alt="" width="20" height="20"> Databricks</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
 
         <!-- ===== Contact ===== -->
         <section id="contact" class="cta">
-            <h2>Drowning in Excel reports?</h2>
-            <p>Book a free discovery call. Tell us what your reporting looks like today and we'll show you what the monthly plan would cover for your site.</p>
-            <!-- Swap this for a company address (e.g. hello@reefanalytics.com.au) once your domain email is set up -->
-            <a href="mailto:zac.hollyock@gmail.com?subject=Reef%20Analytics%20enquiry" class="button">Get in touch</a>
-            <p class="note">Based in Perth, Western Australia. Working with sites across Australia.</p>
+            <div class="container cta-grid">
+                <h2>Drowning in Excel reports?</h2>
+                <div class="cta-body">
+                    <p class="lead">Book a free discovery call. Tell us what your reporting looks like today and we’ll show you what the monthly plan would cover for your site.</p>
+                    <!-- Swap this for a company address (e.g. hello@reefanalytics.com.au) once your domain email is set up -->
+                    <a href="mailto:zac.hollyock@gmail.com?subject=Reef%20Analytics%20enquiry" class="button">Get in touch</a>
+                    <p class="note">Based in Perth, Western Australia. Working with sites across Australia.</p>
+                </div>
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>© 2026 Reef Analytics · Perth, WA</p>
-        <!-- Add your ABN here: <p>ABN 00 000 000 000</p> -->
+        <div class="container footer-inner">
+            <a href="#" class="brand brand-large" aria-label="Reef Analytics, back to top"><span class="brand-mark">RA</span> Reef Analytics</a>
+            <ul class="footer-links">
+                <li><a href="#services">Monthly plan</a></li>
+                <li><a href="#case-studies">Case studies</a></li>
+                <li><a href="#approach">Approach</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <p class="legal">© 2026 Reef Analytics, Perth WA</p>
+            <!-- Add your ABN here: <p>ABN 00 000 000 000</p> -->
+        </div>
     </footer>
 </body>
 
