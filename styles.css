@@ -117,6 +117,27 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--color-focus); o
 .project-foot { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-md); margin-top: var(--space-xl); padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); }
 .project-link { color: var(--color-accent); font-weight: 600; text-decoration: underline; text-underline-offset: 0.2em; transition: color var(--dur-micro) var(--ease-out); }
 
+/* ===== KPI tiles (counts up once in view; final values without script or motion) ===== */
+.kpis { margin: 0 0 var(--space-2xl); }
+.kpi-row { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: var(--rule-hair) solid var(--color-rule); }
+.kpi { padding: var(--space-xl) var(--space-xl) var(--space-xl) 0; display: flex; flex-direction: column; gap: var(--space-sm); min-width: 0; }
+.kpi + .kpi { padding-left: var(--space-xl); border-left: var(--rule-hair) solid var(--color-rule); }
+.kpi:last-child { padding-right: 0; }
+.kpi-label, .kpi-note, .kpis figcaption { color: var(--color-muted); font-size: var(--text-sm); }
+.kpi-value { font-family: var(--font-outlier); font-size: var(--text-display-s); line-height: 1; letter-spacing: -0.03em; color: var(--color-ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.kpi-bar { position: relative; height: 6px; margin-top: var(--space-xs); border-radius: var(--radius-pill); background: var(--color-paper-3); }
+.kpi-fill { position: absolute; inset: 0; border-radius: inherit; background: var(--color-accent); transform-origin: left center; transform: scaleX(var(--to)); }
+.kpi-target { position: absolute; top: -5px; bottom: -5px; left: calc(var(--at) * 100%); width: 2px; background: var(--color-ink); border-radius: 1px; }
+.kpis figcaption { margin-top: var(--space-md); }
+.kpis.is-armed .kpi-fill { transform: scaleX(0); }
+.kpis.is-in .kpi-fill { transform: scaleX(var(--to)); transition: transform 900ms var(--ease-out); transition-delay: calc(var(--i, 0) * 80ms); }
+.kpi:nth-child(2) { --i: 1; } .kpi:nth-child(3) { --i: 2; }
+@media (max-width: 60rem) {
+    .kpi-row { grid-template-columns: minmax(0, 1fr); }
+    .kpi, .kpi + .kpi { padding: var(--space-lg) 0; border-left: 0; }
+    .kpi + .kpi { border-top: var(--rule-hair) solid var(--color-rule); }
+}
+
 /* ===== Why us ===== */
 .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); }
 .fact { border-top: 2px solid var(--color-accent); padding-top: var(--space-lg); }
