@@ -1,10 +1,10 @@
 /* Hallmark · shape: Workbench (kept order) · genre: modern-minimal · theme: brand · redesign: full
- * paper: oklch(19% 0.012 45) · accent: oklch(68% 0.15 40) · display: Geist 600 · body: Geist 400 · hero: Stage (/), Banner (/projects/mine-operations) · nav: edge-aligned sticky · footer: mast · signature: the real production dashboard, framed large on the first screen
+ * paper: #F5F2EC (Sand) · accent: #1F7A72 (Reef Teal) · display: Inter 700 · body: Inter 400 · hero: Stage (/), Banner (/projects/mine-operations) · nav: edge-aligned sticky · footer: mast · signature: the real production dashboard, framed large on the first screen
  * axes: dark/grotesk-sans/chromatic-rust · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · sweep: Floor 0 open (76 is the sandbox blocking api.iconify.design, live site unaffected) · Reflex 0 open, 3 waived (44c, 77, 79) · finish-review: in-thread · 3 findings (hero head stub, hero gap, tab primary clash) · 3 resolved */
 /* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: P, a services page argues by showing; led with the pipeline itself (raw, clean, marts, dashboard) instead of feature cards */
 /* Hallmark · waive 44c · /projects/mine-operations is a Banner: the overview starts above the fold · a case study page leads with its title, the pipeline below is the content */
-/* Hallmark · palette: iron ore (warm dark, rust signal) by request, replacing the reef teal and charcoal · the RA mark and favicon follow the accent */
+/* Brand · palette, type and logo follow the Reef Analytics brand guidelines v1.0 (Strata logo): Sand paper, Reef Ink text, Reef Teal accent, Inter · the contact band is Reef Ink with the reversed colours */
 /* Hallmark · waive 79 · the hero's text ends level with the dashboard and the next section's head already shows above the 900px fold · a taller visual would push the plan below it */
 /* Hallmark · waive 77 · Overview and What we’d add next are the owner's short case study copy · nothing to show there yet, padded sections would be worse */
 /* Hallmark · reworded hero line "Your site's data team, on a monthly plan. We build and look after your production, maintenance and safety reporting in Power BI, so you get the reports you need without hiring a data team." to "Your site’s data team on a monthly plan: Power BI reporting for production, maintenance and safety." · 58 names the hero paragraph */
@@ -56,13 +56,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--color-focus); o
 .topbar nav a:hover { color: var(--color-ink); }
 .topbar nav a:active { color: var(--color-accent); }
 
-.brand { display: inline-flex; align-items: center; gap: var(--space-sm); color: var(--color-ink); font-weight: 600; text-decoration: none; letter-spacing: -0.01em; }
+.brand { display: inline-flex; align-items: center; color: var(--color-ink); text-decoration: none; }
 .brand:hover { color: var(--color-ink); }
-.brand-mark {
-    display: inline-grid; place-items: center; width: 32px; height: 32px;
-    border-radius: var(--radius-control); background: var(--color-accent); color: var(--color-accent-ink);
-    font-size: var(--text-sm); font-weight: 600; letter-spacing: 0;
-}
+.brand-logo { display: block; height: 36px; width: auto; }
 
 /* ===== Hero ===== */
 .hero { padding-block: var(--space-3xl) var(--space-md); }
@@ -175,7 +171,15 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--color-focus); o
 #credentials .skills { margin-top: var(--space-xl); }
 
 /* ===== Contact ===== */
-.cta { padding-block: var(--section-gap); background: var(--color-paper-2); border-top: var(--rule-hair) solid var(--color-rule); color: var(--color-ink); }
+.cta {
+    /* Reversed colours on Reef Ink, as in the brand guidelines */
+    --color-ink: #FFFFFF; --color-ink-2: #D6E7E4; --color-muted: #A9C4C0;
+    --color-accent: var(--brand-shallows); --color-accent-ink: var(--brand-ink); --color-focus: var(--brand-shallows);
+    --color-rule: #2A4A53; --color-rule-strong: #3D5E67;
+    padding-block: var(--section-gap); background: var(--brand-ink); color: var(--color-ink);
+}
+.cta ::selection { color: var(--brand-ink); }
+.cta-mark { width: 72px; height: auto; margin-bottom: var(--space-xl); }
 .cta-grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--gap-columns); align-items: end; }
 .cta h2 { font-size: var(--text-display-s); max-width: 12ch; }
 .cta .lead { color: var(--color-ink-2); margin-bottom: var(--space-xl); }
@@ -184,8 +188,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--color-focus); o
 /* ===== Footer ===== */
 footer { padding-block: var(--space-3xl) var(--space-2xl); border-top: var(--rule-hair) solid var(--color-rule); }
 .footer-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-xl) var(--gap-columns); align-items: center; }
-.brand-large { font-size: var(--text-2xl); }
-.brand-large .brand-mark { width: 48px; height: 48px; font-size: var(--text-lg); }
+.brand-large .brand-logo { height: 56px; }
 .footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-lg); }
 .footer-links a { color: var(--color-ink-2); text-decoration: none; }
 .footer-links a:hover { color: var(--color-ink); }
