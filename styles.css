@@ -262,3 +262,10 @@ footer { padding-block: var(--space-3xl) var(--space-2xl); border-top: var(--rul
     .hero-actions .button { flex: 1 1 auto; }
 }
 
+
+/* ===== Demo dashboard (Power BI "Publish to web" embed) ===== */
+/* 16:9 report page plus room for Power BI's page bar along the bottom */
+.demo { margin: 0; }
+.embed, .embed-placeholder { display: block; width: 100%; aspect-ratio: 16 / 9.6; border: 0; border-radius: calc(var(--radius-card) - var(--space-xs)); background: var(--color-sheet); }
+.embed-placeholder { display: grid; place-items: center; padding: var(--space-lg); text-align: center; }
+.demo figcaption { margin-top: var(--space-sm); color: var(--color-muted); font-size: var(--text-sm); }
