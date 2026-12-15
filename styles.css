@@ -82,6 +82,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--color-focus); o
 .head-split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--gap-columns); align-items: end; margin-bottom: var(--space-2xl); }
 .head-split .lead, .case-intro p { color: var(--color-muted); }
 .case-intro h3 { margin-bottom: var(--space-xs); }
+/* Case study tabs: one tab per contractor type */
+.case-tabs > .tab-buttons { margin-bottom: var(--space-2xl); }
+.case-tabs .case-intro { margin-bottom: var(--space-xl); }
 #why h2, #approach h2 { margin-bottom: var(--space-2xl); }
 
 /* ===== Monthly plan rows ===== */
