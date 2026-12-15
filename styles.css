@@ -269,3 +269,13 @@ footer { padding-block: var(--space-3xl) var(--space-2xl); border-top: var(--rul
 .embed, .embed-placeholder { display: block; width: 100%; aspect-ratio: 16 / 9.6; border: 0; border-radius: calc(var(--radius-card) - var(--space-xs)); background: var(--color-sheet); }
 .embed-placeholder { display: grid; place-items: center; padding: var(--space-lg); text-align: center; }
 .demo figcaption { margin-top: var(--space-sm); color: var(--color-muted); font-size: var(--text-sm); }
+
+/* ===== Tabs on phones ===== */
+/* One tidy row: case study tabs drop to short names ("Mining", "Drilling", "Maintenance"),
+   and any row that still doesn't fit scrolls sideways instead of wrapping into a tall pill */
+@media (max-width: 40rem) {
+    .tab-buttons { display: flex; flex-wrap: nowrap; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+    .tab-buttons::-webkit-scrollbar { display: none; }
+    .tab-button { flex: 0 0 auto; white-space: nowrap; padding-inline: var(--space-md); }
+    .tab-extra { display: none; }
+}
